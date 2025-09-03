@@ -1,0 +1,6 @@
+flask
+flask-cors
+snscrape
+pandas
+scikit-learn
+matplotlib
